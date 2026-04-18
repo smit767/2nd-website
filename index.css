@@ -1,0 +1,814 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+.nav {
+    height: 9vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1vw;
+    box-shadow: 3px 12px 11px -5px rgba(222, 190, 190, 0.75);
+    -webkit-box-shadow: 3px 12px 11px -5px rgba(222, 190, 190, 0.75);
+    -moz-box-shadow: 3px 12px 11px -5px rgba(222, 190, 190, 0.75);
+}
+
+.nav img {
+    display: none;
+    height: 3.5vh;
+    width: 5vw;
+    filter: brightness(0) saturate(100%) invert(18%) sepia(73%) saturate(6672%) hue-rotate(161deg) brightness(101%) contrast(94%);
+}
+
+.nav1-2 {
+    display: flex;
+    gap: 3vw;
+    color: green;
+}
+
+.header {
+    width: 100%;
+    height: 180vh;
+    border: 1px solid black;
+
+}
+
+.home,
+.all {
+    color: #00ab6c;
+    font-size: normal;
+    font-weight: normal;
+
+}
+
+.head1 {
+    width: 100%;
+    height: 25vh;
+    border: 1px solid blue;
+    display: flex;
+    padding: 1.1rem;
+    gap: 1.5rem;
+
+}
+
+.firstimg img {
+    height: 17vh;
+    border-radius: 5rem;
+    border: 6px solid rgb(250, 244, 244);
+    margin-left: 7rem;
+}
+
+.josh {
+    color: rgb(188, 183, 177);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+
+}
+
+.joshburton {
+    color: black;
+    font-size: 2.3rem;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.Auckland {
+
+    gap: .4rem;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-size: .9rem;
+}
+
+.freelance {
+    display: flex;
+    gap: .4rem;
+    font-size: .9rem;
+}
+
+.Arklabs {
+    color: #00ab6c;
+}
+
+.connect {
+    display: flex;
+    gap: .8rem;
+
+}
+
+.connect img {
+    height: 2.8vh;
+    width: 1.4vw;
+    filter: brightness(0) saturate(100%) invert(30%) sepia(6%) saturate(369%) hue-rotate(163deg) brightness(98%) contrast(93%);
+}
+
+.connect img:hover {
+    filter: brightness(0) saturate(100%) invert(60%) sepia(98%) saturate(4395%) hue-rotate(130deg) brightness(93%) contrast(101%);
+}
+
+.feature {
+    border: 1px solid black;
+    height: 10vh;
+    width: 100%;
+    display: flex;
+
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    flex-direction: column;
+
+
+
+}
+
+.fea {
+    margin-left: 9vw;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+    width: 8vw;
+    height: 6vh;
+
+
+    border-bottom: 1px solid rgb(164, 114, 114);
+}
+
+.line {
+    width: 80vw;
+    /* border: 1px solid rgb(225, 214, 214); */
+
+    margin-left: 8.1rem;
+
+
+    border-bottom: 1px solid rgba(182, 9, 9, 0.2);
+    /* A very light, semi-transparent black */
+
+}
+
+.head2 {
+    height: 45vh;
+    width: 100%;
+    display: flex;
+
+    border: 1px solid black;
+    gap: 3vw;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.box1 {
+    height: 40vh;
+    width: 25.7vw;
+    border: 1px solid black;
+    border-radius: .3rem;
+    display: flex;
+}
+
+.img1 {
+    border: 1px solid black;
+    height: 39.8vh;
+    width: 9.6vw;
+    justify-content: flex-start;
+    align-items: flex-start;
+    display: flex;
+    border-top-left-radius: .1rem;
+    border-bottom-left-radius: .2rem;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.img1 img {
+
+    background-position: center;
+    height: 39.5vh;
+    width: 21vw;
+    position: absolute;
+    left: -5.3vw;
+    align-self: start;
+    border-top-left-radius: .1rem;
+    border-bottom-left-radius: .4rem;
+    clip-path: polygon(25% 0, 70% 0, 70% 100%, 24% 100%);
+
+
+}
+
+#box1 {
+    height: 10vh;
+
+}
+
+.inbox {
+    height: 100%;
+    width: 10vw;
+
+}
+
+.inside {
+
+    border: 1px solid black;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: start;
+
+    gap: 2rem;
+}
+
+.blazing {
+    text-align: start;
+    font-size: 1rem;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.gradle {
+    text-align: start;
+    color: rgb(133, 129, 122);
+}
+
+.third {
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+}
+
+.avator img {
+    border-radius: 4rem;
+    width: 2.7vw;
+    height: 4.8vh;
+}
+
+.march {
+    font-size: .9rem;
+}
+
+.book img {
+    height: 3vh;
+    width: 1.4vw;
+}
+
+.allstories {
+    height: 90vh;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 100%;
+    border: 1px solid blue;
+    flex-wrap: nowrap;
+}
+
+.box2 {
+    height: 80vh;
+    width: 26vw;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.box2-1 {
+    height: 40%;
+    width: 100%;
+    border: 1px solid blue;
+    background-position: center;
+}
+
+.box2-1 img {
+    height: 100%;
+    width: 100%;
+}
+
+.box2-2 {
+    height: 100%;
+    /* border: 1px solid blue;   */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+
+}
+
+.last {
+    margin-top: 4rem;
+    display: flex;
+    gap: 9rem;
+    align-items: center;
+}
+
+.lastavator {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .9rem;
+}
+
+.margin-left {
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 88.9%;
+
+
+}
+
+#bigfont {
+    font-size: 1.1vw;
+    font-weight: normal;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.last-2 {
+    margin-top: 5.4rem;
+    display: flex;
+    gap: 9rem;
+    align-items: center;
+}
+
+.footer {
+    height: 23vh;
+    border: 1px solid rgb(202, 24, 24);
+    width: 100%;
+
+    gap: 5vw;
+}
+
+.ft-1 {
+    height: 13vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 1.1rem;
+
+}
+
+.hover {
+    height: 6vh;
+    width: 10vw;
+    color: #050606;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: .5rem;
+    transition: .1s;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.hover:hover {
+    background-color: #050606;
+    color: white;
+}
+
+.ft-2 {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70vw;
+}
+
+.ft2-1 {
+    height: 3vh;
+    border: 1px solid black;
+    display: flex;
+    gap: .4rem;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.ft2-2 {
+    display: flex;
+}
+
+.ft2-2 img {
+    height: 3vh;
+    filter: brightness(0) saturate(100%) invert(65%) sepia(12%) saturate(16%) hue-rotate(354deg) brightness(86%) contrast(86%);
+
+}
+
+.ft2icon img {
+    margin-top: .3vw;
+    height: 2vh;
+    width: 3vw;
+    filter: brightness(0) saturate(100%) invert(65%) sepia(12%) saturate(16%) hue-rotate(354deg) brightness(86%) contrast(86%);
+}
+
+.ft2icon img:hover {
+    cursor: pointer;
+    filter: brightness(0) saturate(100%) invert(16%) sepia(88%) saturate(2405%) hue-rotate(261deg) brightness(91%) contrast(83%);
+}
+
+.heart img {
+    margin-top: .3vw;
+    height: 2vh;
+    width: 1.2vw;
+    filter: brightness(0) saturate(100%) invert(65%) sepia(12%) saturate(16%) hue-rotate(354deg) brightness(86%) contrast(86%);
+    align-self: center;
+
+}
+
+.heart img:hover {
+    filter: brightness(0) saturate(100%) invert(34%) sepia(97%) saturate(4081%) hue-rotate(346deg) brightness(86%) contrast(91%);
+    cursor: pointer;
+}
+
+
+/* ============================================ */
+/* RESPONSIVE DESIGN - MEDIA QUERIES */
+/* ============================================ */
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+    .firstimg img {
+        margin-left: 3rem;
+    }
+
+    .joshburton {
+        font-size: 3.3vw;
+    }
+    .fea{
+        width: 60vw;
+    }
+
+    .header {
+        height: 310vh;
+    }
+
+    .allstories {
+        height: 250vh;
+
+    }
+
+    .box1 {
+        width: 40vw;
+    }
+
+    .connect img {
+        height: 2.4vh;
+        width: 2.3vw;
+    }
+
+    .box2 {
+        width: 40vw;
+    }
+
+    .head2 {
+        height: 100vh;
+    }
+
+    .feature {
+        height: 10vh;
+
+    }
+
+    .flex {
+        width: 20vw;
+    }
+
+    .fea {
+        width: 15vw;
+    }
+
+    .allstories {
+        flex-wrap: wrap;
+        height: 150vh;
+        border: #00ab6c;
+    }
+
+    .gradle {
+        font-size: 1rem;
+    }
+
+    #bigfont {
+        font-size: .9rem;
+    }
+
+    .avator img {
+        width: 2rem;
+    }
+
+    .book img {
+        width: 1.1rem;
+    }
+
+    .ft2-1 {
+        display: flex;
+        border: 1px solid red;
+        width: 34vw;
+        justify-content: flex-start;
+        text-align: start;
+        flex-wrap: wrap;
+    }
+
+    .last,
+    .last-2 {
+        gap: 7rem;
+    }
+
+    .footer {
+        height: 22vh;
+    }
+
+    .ft-2 {
+        gap: 56vw;
+    }
+
+    .ft-1 {
+        text-align: center;
+    }
+
+    .hover {
+        width: 14vw;
+    }
+
+    .heart img {
+        height: 15px;
+        width: 1rem;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .hamburger img {
+        display: flex;
+        width: 30px;
+        height: auto;
+    }
+
+    .nav {
+        padding: 15px;
+    }
+
+    .home,
+    .all {
+        display: none;
+    }
+
+    .head1 {
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+        text-align: center;
+        padding: 2rem 1rem;
+    }
+
+    .firstimg img {
+        margin-left: 0;
+        height: 120px;
+        width: 120px;
+    }
+
+    .josh {
+        align-items: center;
+    }
+
+    .joshburton {
+        font-size: 1.8rem;
+    }
+
+    .Auckland {
+        align-items: center;
+    }
+
+    .freelance {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .connect img {
+        width: 30px;
+        height: auto;
+    }
+
+    .header {
+        height: auto;
+    }
+
+    .fea {
+        margin-left: 5vw;
+        width: auto;
+    }
+
+    .line {
+        margin-left: 5vw;
+        width: 90vw;
+    }
+
+    .head2 {
+        height: auto;
+        padding: 2rem 0;
+    }
+
+    .box1 {
+        width: 90vw;
+        height: auto;
+        min-height: 350px;
+    }
+
+    .img1 {
+        display: flex;
+        width: 67vw;
+        height: 348px;
+    }
+
+    .img1 img {
+        width: 80.7vw;
+        height: 51.1vh;
+        left: -19.9vw;
+    }
+
+    .inside {
+        padding: 1.5rem;
+    }
+
+    .avator img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .book img {
+        width: 25px;
+        height: auto;
+    }
+    .fea{
+          width: 30vw;
+    }
+    .feature{
+        height: 8vh;
+    }
+
+    .allstories {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 2rem 0;
+    }
+
+    .box2 {
+        width: 90vw;
+        height: auto;
+    }
+
+    .box2-1 {
+        height: 250px;
+    }
+
+    .last,
+    .last-2 {
+        gap: 2rem;
+        flex-wrap: wrap;
+        margin-top: 2rem;
+    }
+
+    #bigfont {
+        font-size: 0.9rem;
+    }
+
+    .footer {
+        height: auto;
+        padding: 2rem 0;
+    }
+
+
+    .ft-2 {
+        flex-direction: column;
+        gap: 2rem;
+        height: auto;
+    }
+
+    .ft2-1 {
+        display: flex;
+        width: 45vw;
+    }
+
+    .hover {
+        width: auto;
+        padding: 12px 30px;
+    }
+
+    .ft2icon img {
+        width: 30px;
+    }
+
+    .heart img {
+        width: 20px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .nav {
+        padding: 10px;
+    }
+
+    .firstimg img {
+        height: 100px;
+        width: 100px;
+    }
+
+    .joshburton {
+        font-size: 1.5rem;
+    }
+
+    .Auckland {
+        font-size: 0.85rem;
+    }
+
+    .connect img {
+        width: 25px;
+    }
+
+    .fea {
+        font-size: 1.2rem;
+    }
+
+    .box1 {
+        width: 95vw;
+        min-height: 300px;
+    }
+
+    .blazing {
+        font-size: 0.95rem;
+    }
+
+    .gradle {
+        font-size: 0.85rem;
+    }
+
+    .box2 {
+        width: 95vw;
+    }
+
+    .box2-1 {
+        height: 200px;
+    }
+
+    .margin-left h3 {
+        font-size: 1.1rem;
+    }
+
+    #bigfont {
+        font-size: 0.85rem;
+    }
+
+    .hover {
+        font-size: 0.95rem;
+        padding: 10px 25px;
+    }
+
+    .ft2-1 {
+        font-size: 0.85rem;
+    }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 320px) {
+    .firstimg img {
+        height: 80px;
+        width: 80px;
+    }
+
+    .joshburton {
+        font-size: 1.3rem;
+    }
+   .flex{
+     width: 40vw;
+   }
+    .fea {
+        font-size: 1rem;
+    }
+
+    .box1,
+    .box2 {
+        width: 98vw;
+    }
+
+    .blazing {
+        font-size: 0.9rem;
+    }
+
+    .margin-left h3 {
+        font-size: 1rem;
+    }
+}
